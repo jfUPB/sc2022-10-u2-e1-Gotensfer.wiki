@@ -18,4 +18,5 @@ Para la función `arrayCommon()`
 7) Al final de realizar todos los ciclos, se pone el tamaño correcto de `arrOut->size` y se reserva el espacio de memoria correcto para `arrOut`, como ya habia un espacio reservado originalmente, se usa `realloc` para cambiar por el nuevo espacio de memoria
 
 El mayor problema que tenia era la confusión con los operadores & y *, varias veces era tipo "uhhh, cual es el que uso?", y tuve un mini choque al darme cuenta que los booleanos no estaban nativamente definidos, tonces toco usar el trucazo de hacer la analogia con 1 y 0, que pues es lo mismo pero aja
+
 Encontré que usar C es algo incomodo, pero eso es porque ya me acostumbre a otros lenguajes de alto nivel jskaskj
